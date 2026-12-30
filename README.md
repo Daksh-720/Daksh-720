@@ -41,7 +41,6 @@
 ![npm](https://img.shields.io/badge/npm-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white&labelColor=000000) ![JWT](https://img.shields.io/badge/JWT-9542f5?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=000000)![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=000000) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=000000) ![Java AWT](https://img.shields.io/badge/-Java_AWT-b0e0e6?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000) ![Vercel](https://img.shields.io/badge/-Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000) ![Python](https://img.shields.io/badge/-Python-7952B3?style=for-the-badge&logo=python&logoColor=white&labelColor=000000)
 
 # 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Daksh-720&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Daksh-720&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
